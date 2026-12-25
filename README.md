@@ -12,7 +12,8 @@
 
 **Контакты:**
 * 📧 Почта: [afon321@mail.ru](mailto:afon321@mail.ru)
-* 💬 Мессенджер MAX: [Написать в MAX]([https://max.ru](https://max.ru/u/f9LHodD0cOJLub9nxyhllVHPQIPMdXGp9VScMmoB4BiIs-gIcXvH2-d97Sk))
+* 💬 Мессенджер MAX: [Написать в MAX](https://max.ru/u/f9LHodD0cOJLub9nxyhllVHPQIPMdXGp9VScMmoB4BiIs-gIcXvH2-d97Sk)
+
 
 <!---
 Vasilij-A/Vasilij-A is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
